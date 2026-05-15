@@ -13,10 +13,11 @@ h1{
     color: aqua;
 }
 .container {
-  background: white;
+  background: rgb(194, 82, 82);
   padding: 30px;
   border-radius: 10px;
-  text-align: center;
+  text-align: center; 
+  box-shadow: #6c63ff;
 }
 
 button {
