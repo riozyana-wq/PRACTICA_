@@ -9,7 +9,9 @@ body {
 
   height: 100vh;
 }
-
+h1{
+    color: aqua;
+}
 .container {
   background: white;
   padding: 30px;
